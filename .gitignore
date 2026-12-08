@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# SQLite WAL files
+shiftswap.db-wal
+shiftswap.db-shm
